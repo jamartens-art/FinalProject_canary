@@ -4764,7 +4764,7 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 63.9, y: 76.3, z: -10}
+  m_LocalPosition: {x: 18.3, y: 136.2, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10634,6 +10634,63 @@ Transform:
   - {fileID: 710853161}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1820760820
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 650822109883553617, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_Name
+      value: GameManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -37.04207
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.85965
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6589036855572838386, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2c6f25189b9f6445d8718dcafa3a7ff5, type: 3}
 --- !u!1 &1868346415
 GameObject:
   m_ObjectHideFlags: 0
@@ -11182,7 +11239,7 @@ Transform:
   m_GameObject: {fileID: 2050701143}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 63.9, y: 76.3, z: -10}
+  m_LocalPosition: {x: 18.3, y: 136.2, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12369,11 +12426,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9197993086275048230, guid: b46d5bd8260ef4a61bd154e94004f738, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 63.9
+      value: 18.3
       objectReference: {fileID: 0}
     - target: {fileID: 9197993086275048230, guid: b46d5bd8260ef4a61bd154e94004f738, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 76.3
+      value: 136.2
       objectReference: {fileID: 0}
     - target: {fileID: 9197993086275048230, guid: b46d5bd8260ef4a61bd154e94004f738, type: 3}
       propertyPath: m_LocalPosition.z
@@ -12981,7 +13038,7 @@ Transform:
   m_GameObject: {fileID: 8316714691451176681}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -13.7, y: 1.9, z: 0}
+  m_LocalPosition: {x: -4.2, y: 2.2, z: 0}
   m_LocalScale: {x: 1.51, y: 1.51, z: 1.51}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -14003,6 +14060,7 @@ PolygonCollider2D:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 1820760820}
   - {fileID: 330585546}
   - {fileID: 2050701145}
   - {fileID: 1604737020}
