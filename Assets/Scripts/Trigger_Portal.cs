@@ -11,9 +11,9 @@ public class Trigger_Portal : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        Debug.Log(123);
         if (collision.gameObject.CompareTag("Player") && goToScene != "")
         {
+            // Debug.Log(123);
             SceneManager.LoadScene(goToScene);
         }
     }

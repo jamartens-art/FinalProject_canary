@@ -63,8 +63,14 @@ TagManager:
   - name: Backgroundcity-3
     uniqueID: 2167225667
     locked: 0
+  - name: Cloudcity-3
+    uniqueID: 1910476901
+    locked: 0
   - name: Backgroundcity-2
     uniqueID: 1031891759
+    locked: 0
+  - name: Cloudscity-2
+    uniqueID: 2494645477
     locked: 0
   - name: Character
     uniqueID: 716778549
