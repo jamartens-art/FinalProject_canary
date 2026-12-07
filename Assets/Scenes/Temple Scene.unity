@@ -4197,7 +4197,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &888828446
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5898,18 +5898,6 @@ PrefabInstance:
       value: Character
       objectReference: {fileID: 0}
     - target: {fileID: 9197993086275048230, guid: b46d5bd8260ef4a61bd154e94004f738, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9197993086275048230, guid: b46d5bd8260ef4a61bd154e94004f738, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9197993086275048230, guid: b46d5bd8260ef4a61bd154e94004f738, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9197993086275048230, guid: b46d5bd8260ef4a61bd154e94004f738, type: 3}
       propertyPath: m_LocalPosition.x
       value: -51.5
       objectReference: {fileID: 0}
@@ -5948,10 +5936,6 @@ PrefabInstance:
     - target: {fileID: 9197993086275048230, guid: b46d5bd8260ef4a61bd154e94004f738, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9197993086275048230, guid: b46d5bd8260ef4a61bd154e94004f738, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

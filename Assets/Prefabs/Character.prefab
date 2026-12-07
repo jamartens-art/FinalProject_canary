@@ -260,7 +260,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 8840272390288735166}
   - {fileID: 1688056811465060449}
@@ -313,7 +313,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 716778549
-  m_SortingLayer: 9
+  m_SortingLayer: 11
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1326076812272717313, guid: c14d7a2802fa0406fb4a1e78df1106db, type: 3}
@@ -696,7 +696,7 @@ MonoBehaviour:
     m_Bits: 8
   groundCheck: {fileID: 8840272390288735166}
   runSpeed: 30.4
-  jumpForce: 30
+  jumpForce: 25
   fallMultiplier: 2.5
   lowJumpMultiplier: 3
   movementSmoothing: 0.05
