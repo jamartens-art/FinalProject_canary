@@ -702,7 +702,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MusicManager
   themes:
-  - clip: {fileID: 8300000, guid: b9d02ef7d392d471894e1e34657ce411, type: 3}
+  - clip: {fileID: 8300000, guid: 1d3e88b5cd7fa42eaacea6554d7484d0, type: 3}
     sceneAssets:
     - {fileID: 102900000, guid: 99c9720ab356a0642a771bea13969a05, type: 3}
     - {fileID: 102900000, guid: e6501570282c04189aff44968207f5bf, type: 3}
