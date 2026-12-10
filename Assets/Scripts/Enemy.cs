@@ -57,7 +57,9 @@ public class Enemy : MonoBehaviour
         if (rb2d == null || animator == null)
         {
             Debug.LogError("Rigidbody2D and Animator required");
+            #if UNITY_EDITOR
             UnityEditor.EditorApplication.isPlaying = false;
+            #endif
         }
     }
 
